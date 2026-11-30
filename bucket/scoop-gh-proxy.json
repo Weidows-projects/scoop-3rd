@@ -5,10 +5,13 @@
     "license": "MIT",
     "url": "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh.ps1",
     "hash": "027958e29a3086c09530c74b85914d3060a989d82d66c67902698e8492bbd023",
-    "installer": {
-        "script": "Copy-Item \"$dir\\scoop-gh.ps1\" \"$scoopdir\\shims\\scoop-gh.ps1\" -Force"
-    },
-    "uninstaller": {
-        "script": "Remove-Item \"$scoopdir\\shims\\scoop-gh.ps1\" -Force -ErrorAction SilentlyContinue"
-    }
+    "bin": "scoop-gh.ps1",
+    "post_install": [
+        "$real = \"$dir\\scoop-gh.ps1\"",
+        "$shim = \"$scoopdir\\shims\\scoop-gh.ps1\"",
+        "Set-Content -Path $shim -Value \"# $real\" -Encoding UTF8",
+        "Add-Content -Path $shim -Value ('$path = \"' + $real + '\"') -Encoding UTF8",
+        "Add-Content -Path $shim -Value 'if ($MyInvocation.ExpectingInput) { $input | & $path @args } else { & $path @args }' -Encoding UTF8",
+        "Add-Content -Path $shim -Value 'exit $LASTEXITCODE' -Encoding UTF8"
+    ]
 }
