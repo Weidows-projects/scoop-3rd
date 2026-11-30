@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Scoop subcommand: download/install apps through a GitHub URL prefix gateway (gh-proxy)",
     "homepage": "https://github.com/Weidows/scoop-gh-proxy",
     "license": "MIT",
@@ -9,9 +9,9 @@
         "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh-proxy.psd1"
     ],
     "hash": [
-        "ea2b4076f30b84e70e34b31055c03bc91ff4b7ee94b4ea9b4b2fa18db4444e78",
+        "542950f765d14fd49f4d6db7c34111c1c8973f63045a8c6f13cfe055f906833b",
         "3ae9ed45257b0c2f9a6203c1c4dd9086d7967c1ef4de4ce9238068fc6e8116f5",
-        "fd315e9ec45e5bf05137e6afafe795c47045d9a0acea4126e5b784f4afe59c44"
+        "2f7a89ea539fec9d95016d058f771bd50ba4bdd3325a5df308618b9b06dd5e5b"
     ],
     "bin": "scoop-gh.ps1",
     "psmodule": {
