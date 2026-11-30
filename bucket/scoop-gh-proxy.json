@@ -1,11 +1,22 @@
 {
-    "version": "1.0.1",
+    "version": "1.1.0",
     "description": "Scoop subcommand: download/install apps through a GitHub URL prefix gateway (gh-proxy)",
     "homepage": "https://github.com/Weidows/scoop-gh-proxy",
     "license": "MIT",
-    "url": "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh.ps1",
-    "hash": "ea2b4076f30b84e70e34b31055c03bc91ff4b7ee94b4ea9b4b2fa18db4444e78",
+    "url": [
+        "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh.ps1",
+        "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh-proxy.psm1",
+        "https://raw.githubusercontent.com/Weidows/scoop-gh-proxy/main/scoop-gh-proxy.psd1"
+    ],
+    "hash": [
+        "ea2b4076f30b84e70e34b31055c03bc91ff4b7ee94b4ea9b4b2fa18db4444e78",
+        "3ae9ed45257b0c2f9a6203c1c4dd9086d7967c1ef4de4ce9238068fc6e8116f5",
+        "2eb4aa835f71777ff10f44e028e5854f78d7e4a8c0a15f570245ff8e38ed4c80"
+    ],
     "bin": "scoop-gh.ps1",
+    "psmodule": {
+        "name": "scoop-gh-proxy"
+    },
     "post_install": [
         "$real = \"$dir\\scoop-gh.ps1\"",
         "$shim = \"$scoopdir\\shims\\scoop-gh.ps1\"",
@@ -13,5 +24,12 @@
         "Add-Content -Path $shim -Value ('$path = \"' + $real + '\"') -Encoding UTF8",
         "Add-Content -Path $shim -Value 'if ($MyInvocation.ExpectingInput) { $input | & $path @args } else { & $path @args }' -Encoding UTF8",
         "Add-Content -Path $shim -Value 'exit $LASTEXITCODE' -Encoding UTF8"
+    ],
+    "notes": [
+        "Tab completion for 'scoop gh' requires scoop-completion, and import order matters:",
+        "    Import-Module scoop-completion",
+        "    Import-Module scoop-gh-proxy",
+        "PowerShell keeps only the LAST native argument completer per command, so importing",
+        "scoop-gh-proxy first would let scoop-completion silently override it."
     ]
 }
