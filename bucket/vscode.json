@@ -1,5 +1,5 @@
 {
-    "version": "1.149.0",
+    "version": "1.149.1",
     "description": "Lightweight but powerful source code editor",
     "homepage": "https://code.visualstudio.com/",
     "license": {
@@ -15,21 +15,21 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://update.code.visualstudio.com/1.149.0/win32-x64-archive/stable#/dl.7z",
+                "https://update.code.visualstudio.com/1.149.1/win32-x64-archive/stable#/dl.7z",
                 "https://raw.githubusercontent.com/Weidows-projects/scoop-3rd/main/scripts/register.zip"
             ],
             "hash": [
-                "91bf0866248dbcfef83a948e41e5c35b9e3c22b2b94563ec5af8b8fa6fcb47db",
+                "1d365e512ecc6f139e7ddcb16f4bf35e168adda3d3263c5d9f1fe85d0c68b950",
                 "A6B668AD01150935B9B4FC44F03AE540CC0750551B809D83B9E6535AF237E844"
             ]
         },
         "arm64": {
             "url": [
-                "https://update.code.visualstudio.com/1.149.0/win32-arm64-archive/stable#/dl.7z",
+                "https://update.code.visualstudio.com/1.149.1/win32-arm64-archive/stable#/dl.7z",
                 "https://raw.githubusercontent.com/Weidows-projects/scoop-3rd/main/scripts/register.zip"
             ],
             "hash": [
-                "9bbf6d1f467c95ee1b62c787cfa1bb5f1c8b45783339cb69350ba916495f945b",
+                "f324f71443f186cc1be37cdfaa1edf067467f29f7f008bf7a0b5865a8ce7bddb",
                 "A6B668AD01150935B9B4FC44F03AE540CC0750551B809D83B9E6535AF237E844"
             ]
         }
