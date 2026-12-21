@@ -6,8 +6,8 @@
 
 - **Bucket 名称**: `3rd`
 - **仓库地址**: https://github.com/Weidows-projects/scoop-3rd
-- **Manifest 目录**: `bucket/` (204 个 manifest)
-- **废弃目录**: `deprecated/` (25 个 manifest)
+- **Manifest 目录**: `bucket/`
+- **废弃目录**: `deprecated/`
 - **CI**: GitHub Actions 自动检查更新 (Excavator, 每日 UTC 0:00)
 
 ---
